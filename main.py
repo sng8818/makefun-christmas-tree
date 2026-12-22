@@ -3,4 +3,4 @@ line = "I held your crooked star, 47 ornaments and a thirsty cat all December, a
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(line)
-print(line)
+print(line.strip())
